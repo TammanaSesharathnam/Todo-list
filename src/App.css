@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+  padding: 20px;
+}
+
+.card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input Section */
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.input-row input:focus {
+  border-color: #667eea;
+}
+
+.input-row button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-row button:hover {
+  background: #5a67d8;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin: 18px 0;
+}
+
+.filters button {
+  flex: 1;
+  margin: 0 4px;
+  padding: 8px 0;
+  border: none;
+  border-radius: 20px;
+  background: #e5e7eb;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.filters button:hover {
+  background: #d1d5db;
+}
+
+/* Task List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: 0.3s;
+}
+
+li:hover {
+  background: #f3f4f6;
+}
+
+li span {
+  cursor: pointer;
+  flex: 1;
+}
+
+/* Completed task */
+.done {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* Buttons inside list */
+li button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  margin-left: 6px;
+  font-size: 13px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+li button:first-child {
+  background: #fde68a;
+}
+
+li button:first-child:hover {
+  background: #fcd34d;
+}
+
+li button:last-child {
+  background: #fecaca;
+}
+
+li button:last-child:hover {
+  background: #fca5a5;
+}
+
+/* Empty UI */
+.empty {
+  text-align: center;
+  padding: 30px 0;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .card {
+    padding: 18px;
+  }
+
+  .filters button {
+    font-size: 12px;
+  }
+}
